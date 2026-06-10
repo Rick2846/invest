@@ -1,0 +1,9 @@
+.env
+*.db
+__pycache__/
+**/__pycache__/
+*.pyc
+journal/
+HALT
+state.json
+.DS_Store

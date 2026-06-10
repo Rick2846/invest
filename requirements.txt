@@ -1,0 +1,4 @@
+openai
+alpaca-py
+python-dotenv
+requests
